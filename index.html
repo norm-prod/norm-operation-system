@@ -1,0 +1,17 @@
+<!doctype html>
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NORM · نظام الأداء والتشغيل</title>
+<style>
+  html,body{margin:0;height:100%;background:#FBFAF9;font-family:'IBM Plex Sans Arabic',system-ui,'Segoe UI',Tahoma,sans-serif;}
+  #root{min-height:100vh;}
+  #boot{position:fixed;inset:0;display:grid;place-items:center;color:#6B6764;font-size:14px;}
+</style>
+</head>
+<body>
+<div id="root"><div id="boot">جارٍ تحميل نظام الأداء…</div></div>
+<script src="./app.js" onerror="var b=document.getElementById('boot'); if(b) b.textContent='تعذّر تحميل app.js — تأكد أن app.js في نفس مجلد index.html.';"></script>
+</body>
+</html>
